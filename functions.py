@@ -1,10 +1,10 @@
 import random
 
 def print_game_matrix(matrix):
-    print("-------------------")
+    print("----------")
     for row in matrix:
         print(" | ".join(row))
-        print("-------------------")
+        print("----------")
 
 def computer_move(matrix):
     available_moves = []
@@ -15,3 +15,5 @@ def computer_move(matrix):
     x, y = random.choice(available_moves) # computer selecting move
     matrix[x][y] = "O" # computer plays move
     return [x,y]
+
+
